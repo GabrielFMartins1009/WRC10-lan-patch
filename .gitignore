@@ -1,0 +1,16 @@
+# Arquivos do jogo (protegidos por direitos autorais) - nunca versionar
+*.exe
+*.exe.original.bak
+*.dll
+
+# Token de sessao e saidas geradas a partir do executavel
+connect.txt
+strings_todas.txt
+strings_filtradas.txt
+contexto_multiplayer.txt
+
+# Logs e relatorios da maquina
+*.log
+*.dmp
+crashrpt.xml
+dxdiag-report.txt
